@@ -1,1 +1,1 @@
-# comp1110-budget-tracker
+# comp1110-trip-planner
