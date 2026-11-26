@@ -40,12 +40,12 @@ Expected output:
 get_budget – Gets the user's travel budget
 calculate_length - Calculates the length of the trip
 get_preferences – Collects the user's preferred activities
--calculate_cost – Estimates the total trip cost
--check_budget– Checks whether the estimated cost fits the budget
--find_destinations – Finds destinations within the user's budget
--match_activities– Matches destinations with preferred activities
--recommend_destination – Selects the best matching destination
--display_trip – Displays the recommended destination and estimated cost
+calculate_cost – Estimates the total trip cost
+check_budget– Checks whether the estimated cost fits the budget
+find_destinations – Finds destinations within the user's budget
+match_activities– Matches destinations with preferred activities
+recommend_destination – Selects the best matching destination
+display_trip – Displays the recommended destination and estimated cost
 
 ## Team responsibilities:
 Melina:
