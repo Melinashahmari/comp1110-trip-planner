@@ -6,7 +6,7 @@
 - Mahsa Shahmari
 
 ## Description: 
-- This is an aplication to help user to choose a suitable trevel destination. 
+- This is an aplication to help user to choose a suitable travel destination. 
 
 ## Example one:
 user input:
@@ -23,12 +23,13 @@ Expect output:
 - length of trip: 5 days 
 
 ## Example 2:
--user input:
+user input:
 -Budget: 2500$
 -Preferred activities: swimming and relaxing
 - Leave date: 2027-02-10
 - Return date: 2027-02-17
 - Preferred climate: warm
+
 Expected output:
 -cost of trip: Cancun
 -recommended trip: 2100$
@@ -36,9 +37,9 @@ Expected output:
 -length of trip: 7 days
 
 ## Functions:
--get_budget – Gets the user's travel budget
--calculate_length - Calculates the length of the trip
--get_preferences – Collects the user's preferred activities
+get_budget – Gets the user's travel budget
+calculate_length - Calculates the length of the trip
+get_preferences – Collects the user's preferred activities
 -calculate_cost – Estimates the total trip cost
 -check_budget– Checks whether the estimated cost fits the budget
 -find_destinations – Finds destinations within the user's budget
@@ -47,17 +48,17 @@ Expected output:
 -display_trip – Displays the recommended destination and estimated cost
 
 ## Team responsibilities:
--Melina:
+Melina:
 -calculate_cost
 -Check_budget
 -find_destinations
 
--Isaac:
+Isaac:
 -get_budget
 -calculate_length
 -get_preferences
 
--Mahsa:
+Mahsa:
 -match_activities
 -recommend_destination
 -display_trip
