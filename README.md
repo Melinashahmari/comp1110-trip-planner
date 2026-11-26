@@ -24,41 +24,41 @@ Expect output:
 
 ## Example 2:
 user input:
--Budget: 2500$
--Preferred activities: swimming and relaxing
+- Budget: 2500$
+- Preferred activities: swimming and relaxing
 - Leave date: 2027-02-10
 - Return date: 2027-02-17
 - Preferred climate: warm
 
 Expected output:
--cost of trip: Cancun
--recommended trip: 2100$
--activities on trip: swimming and relaxing
--length of trip: 7 days
+- cost of trip: Cancun
+- recommended trip: 2100$
+- activities on trip: swimming and relaxing
+- length of trip: 7 days
 
 ## Functions:
-get_budget – Gets the user's travel budget
-calculate_length - Calculates the length of the trip
-get_preferences – Collects the user's preferred activities
-calculate_cost – Estimates the total trip cost
-check_budget– Checks whether the estimated cost fits the budget
-find_destinations – Finds destinations within the user's budget
-match_activities– Matches destinations with preferred activities
-recommend_destination – Selects the best matching destination
-display_trip – Displays the recommended destination and estimated cost
+- get_budget – Gets the user's travel budget
+- calculate_length - Calculates the length of the trip
+- get_preferences – Collects the user's preferred activities
+- calculate_cost – Estimates the total trip cost
+- check_budget– Checks whether the estimated cost fits the budget
+- find_destinations – Finds destinations within the user's budget
+- match_activities– Matches destinations with preferred activities
+- recommend_destination – Selects the best matching destination
+- display_trip – Displays the recommended destination and estimated cost
 
 ## Team responsibilities:
 Melina:
--calculate_cost
--Check_budget
--find_destinations
+- calculate_cost
+- Check_budget
+- find_destinations
 
 Isaac:
--get_budget
--calculate_length
--get_preferences
+- get_budget
+- calculate_length
+- get_preferences
 
 Mahsa:
--match_activities
--recommend_destination
--display_trip
+- match_activities
+- recommend_destination
+- display_trip
