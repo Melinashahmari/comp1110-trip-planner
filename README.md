@@ -1,1 +1,63 @@
 # comp1110-trip-planner
+
+## team members:
+- Melina Shahmari
+- Isaac Edwards
+- Mahsa Shahmari
+
+## Description: 
+- This is an aplication to help user to choose a suitable trevel destination. 
+
+## Example one:
+user input:
+- Budget: 1000$
+- Preferred activities: Hiking and sightseeing
+- Leave date: 2027-01-10
+- Return date: 2027-01-15
+- Preferred climate: cold
+
+Expect output:
+- cost of trip: 850$
+- recommended trip: Banff
+- activities on trip: Hiking and sightseeing
+- length of trip: 5 days 
+
+## Example 2:
+-user input:
+-Budget: 2500$
+-Preferred activities: swimming and relaxing
+- Leave date: 2027-02-10
+- Return date: 2027-02-17
+- Preferred climate: warm
+Expected output:
+-cost of trip: Cancun
+-recommended trip: 2100$
+-activities on trip: swimming and relaxing
+-length of trip: 7 days
+
+## Functions:
+-get_budget – Gets the user's travel budget
+-calculate_length - Calculates the length of the trip
+-get_preferences – Collects the user's preferred activities
+-calculate_cost – Estimates the total trip cost
+-check_budget– Checks whether the estimated cost fits the budget
+-find_destinations – Finds destinations within the user's budget
+-match_activities– Matches destinations with preferred activities
+-recommend_destination – Selects the best matching destination
+-display_trip – Displays the recommended destination and estimated cost
+
+## Team responsibilities:
+-Melina:
+-calculate_cost
+-Check_budget
+-find_destinations
+
+-Isaac:
+-get_budget
+-calculate_length
+-get_preferences
+
+-Mahsa:
+-match_activities
+-recommend_destination
+-display_trip
