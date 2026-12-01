@@ -18,3 +18,85 @@ def find_destinations(destinations, budget):
             affordable_destinations.append(destination)
 
     return affordable_destinations
+
+
+def calculate_length(startDate, endDate):
+    from datetime import date
+    monthDays = [31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31]
+    validInput = False
+    
+    while (validInput == False):
+        startDate = input("Please enter a valid start date in the form month/day/year as integers: ")
+        endDate = input("Please enter a valid end date in the form month/day/year as integers: ")
+        startDates = startDate.split("/")
+        endDates = endDate.split("/")
+        days_traveled = 0
+        i = 1
+        
+        try:
+            startMonth = int(startDates[0])
+            startDay = int(startDates[1])
+            endMonth = int(endDates[0])
+            endDay = int(endDates[1])
+            startYear = int(startDates[2])
+            endYear = int(endDates[2])
+        
+            if (startMonth > 12 or startMonth < 1 or endMonth > 12 or endMonth < 1):
+                print("Month is out of range")
+            elif (startDay > monthDays[startMonth - 1] or  startDay < 1 or endDay > monthDays[endMonth - 1] or endDay < 1):
+                print("Day is out of range")
+            elif (startYear > endYear) or ((startYear == endYear) and (startMonth > endMonth)) or ((startYear == endYear) and (startMonth == endMonth) and (startDay > endDay)):
+                print("Trying to travel back in time")
+            else:
+                validInput = True      
+        except:
+            print("Date is not correctly formatted")
+
+    start_date = date(startYear, startMonth, startDay)
+    end_date = date(endYear, endMonth, endDay)
+
+    days_traveled = (end_date - start_date).days
+    
+    
+    return days_traveled
+
+def getBudget():
+    validInput = False
+    budget = 0
+    while(validInput == False):
+        try:
+            budget = float(input("What is your budget? "))
+            if (budget > 100):
+                validInput = True
+            else:
+                print("Please enter a valid budget above 100$")
+        except ValueError:
+            print("Please enter a valid budget")
+    return budget
+
+
+
+
+def getPreferences():
+    places = ["Banff", "Toronto", "Mexico City", "Miami", "Paris", "Vancouver", "Tokyo", "Denver", "Hong Kong"]
+    print(f"Please choose 2 locations you enjoy:\n1) {places[0]}\n2) {places[1]}\n3) {places[2]}\n4) {places[3]}\n5) {places[4]}\n6) {places[5]}\n7) {places[6]}\n8) {places[7]}\n9) {places[8]}\n")
+    choices = False
+    
+    while(choices == False):
+        try:
+            choice1 = int(input("Choice 1: "))
+            choice2 = int(input("Choice 2: "))
+            
+            if (choice1 > 9 or choice1 < 1) or (choice2 > 9 or choice2 < 1):
+                print("Please enter valid choices")
+            elif (choice1 == choice2):
+                print("Please enter valid choices")
+            else:
+                choices = True
+        except ValueError:
+            print("please enter valid choices\n")
+    
+    choice1 = places[choice1]
+    choice2 = places[choice2]
+            
+    return choice1, choice2
