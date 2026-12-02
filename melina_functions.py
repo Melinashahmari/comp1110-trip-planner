@@ -100,3 +100,46 @@ def getPreferences():
     choice2 = places[choice2]
             
     return choice1, choice2
+
+def match_activities(choice1, choice2):
+    activities = {
+        "Banff": ["hiking", "skiing"],
+        "Toronto": ["shopping", "sightseeing"],
+        "Mexico City": ["museums", "sightseeing"],
+        "Miami": ["swimming", "beach"],
+        "Paris": ["shopping", "museums"],
+        "Vancouver": ["hiking", "shopping"],
+        "Tokyo": ["shopping", "sightseeing"],
+        "Denver": ["hiking", "skiing"],
+        "Hong Kong": ["shopping", "sightseeing"]
+    }
+
+    return activities[choice1], activities[choice2]
+
+
+def recommend_destination(choice1, choice2,
+                          destinations, budget):
+    affordable = find_destinations(destinations, budget)
+
+    if choice1 in affordable and choice2 in affordable:
+        if destinations[choice1] <= destinations[choice2]:
+            return choice1
+        else:
+            return choice2
+    elif choice1 in affordable:
+        return choice1
+    elif choice2 in affordable:
+        return choice2
+    else:
+        return None
+        
+
+def display_trip(destination, cost, activities, days):
+    if destination is not None:
+        print("Recommended destination:", destination)
+        print("Estimated cost: $", cost)
+        print("Activities:", activities)
+        print("Length of trip:", days, "days")
+    else:
+        print("No destination fits your budget.")
+
