@@ -25,7 +25,7 @@ def find_destinations(destinations, budget):
 
 
 
-def calculate_length(startDate, endDate):
+def calculate_length():
     from datetime import date
     monthDays = [31, 28, 31, 30, 31, 30, 31, 31, 30, 31, 30, 31]
     validInput = False
