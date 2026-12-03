@@ -101,8 +101,8 @@ def getPreferences():
         except ValueError:
             print("please enter valid choices\n")
     
-    choice1 = places[choice1]
-    choice2 = places[choice2]
+    choice1 = places[choice1 - 1]
+    choice2 = places[choice2 - 1]
             
     return choice1, choice2
 
