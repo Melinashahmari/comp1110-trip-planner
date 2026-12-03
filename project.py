@@ -1,3 +1,4 @@
+
 def calculate_cost(hotel_per_night, nights, transportation, activities):
     """Calculate the total trip cost."""
     hotel_total = hotel_per_night * nights
