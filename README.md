@@ -5,6 +5,8 @@
 - Isaac Edwards
 - Mahsa Shahmari
 
+ #### Interactive app: [Google AI Studio - Trip Planner](https://ai.studio/apps/3543046f-61ef-4d4a-b943-7b5f317957b4)
+
 ## Description: 
 - This is an aplication to help user to choose a suitable travel destination. 
 
