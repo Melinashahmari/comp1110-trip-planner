@@ -1,4 +1,14 @@
-
+DESTINATIONS = {
+    "Banff": (150, 200, 100),
+    "Toronto": (180, 400, 150),
+    "Mexico City": (100, 500, 100),
+    "Miami": (200, 600, 150),
+    "Paris": (250, 900, 200),
+    "Vancouver": (180, 150, 100),
+    "Tokyo": (200, 1200, 200),
+    "Denver": (150, 400, 100),
+    "Hong Kong": (200, 1100, 150)
+}
 def calculate_cost(hotel_per_night, nights, transportation, activities):
     """Calculate the total trip cost."""
     hotel_total = hotel_per_night * nights
@@ -148,4 +158,41 @@ def display_trip(destination, cost, activities, days):
         print("Length of trip:", days, "days")
     else:
         print("No destination fits your budget.")
+
+def main():
+    budget = getBudget()
+    days = calculate_length()
+    choice1, choice2 = getPreferences()
+
+    destinations = {}
+
+    for place in DESTINATIONS:
+        hotel, transportation, activities = DESTINATIONS[place]
+
+        destinations[place] = calculate_cost(
+            hotel, days, transportation, activities
+        )
+
+    destination = recommend_destination(
+        choice1, choice2, destinations, budget
+    )
+
+    if destination is not None:
+        cost = destinations[destination]
+
+        if check_budget(cost, budget):
+            activities1, activities2 = match_activities(choice1, choice2)
+
+            if destination == choice1:
+                activities = activities1
+            else:
+                activities = activities2
+
+            display_trip(destination, cost, activities, days)
+    else:
+        display_trip(None, 0, [], days)
+
+
+if __name__ == "__main__":
+    main()
 
