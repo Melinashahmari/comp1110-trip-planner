@@ -73,3 +73,23 @@ def test_display_trip(capsys):
     output = capsys.readouterr().out
 
     assert "No destination fits your budget." in output
+
+
+# Isaac's Tests
+
+from unittest.mock import patch
+
+def test_calculate_length():
+    with patch("builtins.input", side_effect=["12/1/2026", "12/5/2026"]):
+        assert calculate_length() == 4
+        
+def test_getBudget():
+    with patch("builtins.input", side_effect=["500"]):
+        assert getBudget() == 500.0
+        
+ 
+       
+def test_getPreferences():
+    with patch("builtins.input", side_effect=["1", "2"]):
+        assert getPreferences() == ("Banff", "Toronto")
+        
