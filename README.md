@@ -7,7 +7,7 @@
 
  #### Interactive app: [Google AI Studio - Trip Planner](https://ai.studio/apps/3543046f-61ef-4d4a-b943-7b5f317957b4)
 
-## Description: ## Description:
+## Description:
 - This is an application that helps users choose a suitable travel destination based on their budget, travel dates, and preferred destinations. 
 
 ## Example one:
