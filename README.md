@@ -11,32 +11,32 @@
 - This is an application that helps users choose a suitable travel destination based on their budget, travel dates, and preferred destinations. 
 
 ## Example one:
-user input:
-- Budget: 1000$
-- Preferred activities: Hiking and sightseeing
-- Leave date: 2027-01-10
-- Return date: 2027-01-15
-- Preferred climate: cold
-
-Expect output:
-- cost of trip: 850$
-- recommended trip: Banff
-- activities on trip: Hiking and sightseeing
-- length of trip: 5 days 
-
-## Example 2:
-user input:
-- Budget: 2500$
-- Preferred activities: swimming and relaxing
-- Leave date: 2027-02-10
-- Return date: 2027-02-17
-- Preferred climate: warm
+User input:
+- Budget: $1500
+- Leave date: 01/10/2027
+- Return date: 01/15/2027
+- Choice 1: Banff
+- Choice 2: Paris
 
 Expected output:
-- cost of trip: Cancun
-- recommended trip: 2100$
-- activities on trip: swimming and relaxing
-- length of trip: 7 days
+- Recommended destination: Banff
+- Estimated cost: $1050
+- Activities: Hiking and skiing
+- Length of trip: 5 days
+
+## Example 2:
+User input:
+- Budget: $2500
+- Leave date: 02/10/2027
+- Return date: 02/17/2027
+- Choice 1: Miami
+- Choice 2: Tokyo
+
+Expected output:
+- Recommended destination: Miami
+- Estimated cost: $2150
+- Activities: Swimming and beach
+- Length of trip: 7 days
 
 ## Functions:
 - get_budget – Gets the user's travel budget
